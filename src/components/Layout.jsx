@@ -161,7 +161,7 @@ export default function Layout() {
           </div>
         </div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-slate-800 text-center text-sm text-slate-500">
-          &copy; {new Date().getFullYear()} tiara cantik hak milik tiara.
+          &copy; {new Date().getFullYear()} tiara imoet
         </div>
       </footer>
     </div>
