@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { ChevronRight } from 'lucide-react';
 
 const MOCK_BOOKS = [
@@ -63,16 +64,16 @@ const MOCK_BOOKS = [
 export default function Home() {
   return (
     <div className="-mt-28">
-      
+
       {/* Section 1: Full Page Hero */}
       <section className="relative w-full min-h-screen flex items-center justify-center overflow-hidden">
-        <img 
-          src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=2000&auto=format&fit=crop" 
-          alt="Perpustakaan" 
+        <img
+          src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=2000&auto=format&fit=crop"
+          alt="Perpustakaan"
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-slate-50"></div>
-        
+
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto flex flex-col items-center mt-20" data-aos="fade-up" data-aos-duration="1000">
           <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 tracking-tight leading-tight">
             Filosofi Teras: Panduan Hidup Ala Stoikisme
@@ -80,9 +81,9 @@ export default function Home() {
           <p className="text-xl md:text-2xl text-slate-200 mb-10 max-w-2xl mx-auto font-light">
             Oleh Henry Manampiring. Temukan ketenangan di tengah hiruk-pikuk dunia modern melalui kebijaksanaan kuno.
           </p>
-          <button className="flex items-center gap-2 bg-white text-slate-900 px-8 py-4 rounded-full font-bold text-lg hover:bg-[#FFC107] hover:text-black transition-all hover:scale-105 shadow-2xl">
+          <Link to="/paket" className="flex items-center gap-2 bg-white text-slate-900 px-8 py-4 rounded-full font-bold text-lg hover:bg-[#FFC107] hover:text-black transition-all hover:scale-105 shadow-2xl">
             Mulai Membaca <ChevronRight className="w-6 h-6" />
-          </button>
+          </Link>
         </div>
       </section>
 
@@ -94,14 +95,14 @@ export default function Home() {
             Lihat Semua <ChevronRight className="w-5 h-5 ml-1" />
           </a>
         </div>
-        
+
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {MOCK_BOOKS.map((book, index) => (
             <div key={book.id} data-aos="fade-up" data-aos-delay={index * 100} className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-300 border border-slate-100 flex flex-col group cursor-pointer hover:-translate-y-2">
               <div className="aspect-[3/4] overflow-hidden bg-slate-100 relative">
-                <img 
-                  src={book.image} 
-                  alt={book.title} 
+                <img
+                  src={book.image}
+                  alt={book.title}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300"></div>
@@ -109,7 +110,7 @@ export default function Home() {
               <div className="p-6 flex flex-col flex-grow">
                 <h3 className="font-bold text-slate-900 text-lg line-clamp-1 mb-1 group-hover:text-[#008BDC] transition-colors">{book.title}</h3>
                 <p className="text-slate-500 text-sm mb-4 font-medium">{book.author}</p>
-                
+
                 <div className="mt-auto flex items-center justify-between">
                   <span className="font-bold text-slate-900 text-lg">{book.price}</span>
                   <button className="text-sm font-semibold bg-blue-50 text-[#008BDC] group-hover:bg-[#008BDC] group-hover:text-white px-4 py-2 rounded-full transition-colors duration-300">
