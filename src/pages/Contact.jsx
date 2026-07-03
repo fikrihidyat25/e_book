@@ -29,7 +29,7 @@ export default function Contact() {
               </div>
               <div>
                 <h4 className="text-lg font-semibold text-slate-900">Telepon / WhatsApp</h4>
-                <p className="text-slate-500 mt-1">+62 812-3456-7890</p>
+                <p className="text-slate-500 mt-1">62819555831</p>
                 <p className="text-sm text-slate-400 mt-1">Senin - Jumat (09:00 - 17:00)</p>
               </div>
             </div>
