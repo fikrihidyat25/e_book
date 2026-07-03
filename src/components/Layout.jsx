@@ -25,7 +25,7 @@ export default function Layout() {
               {/* Logo */}
               <div className="flex-shrink-0 flex items-center gap-2 cursor-pointer mr-6">
                 <BookOpen className="w-7 h-7 text-[#FFC107]" />
-                <Link to="/" className="font-bold text-xl tracking-tight hidden sm:block">Perpus.org</Link>
+                <Link to="/" className="font-bold text-xl tracking-tight hidden sm:block">RuangBaca</Link>
               </div>
 
               {/* Desktop Menu */}
